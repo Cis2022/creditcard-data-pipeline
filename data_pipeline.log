@@ -1,0 +1,28 @@
+2025-10-21 07:33:05,445 - INFO - ✅ Dataset loaded successfully. Shape: (284807, 31)
+2025-10-21 07:34:25,857 - INFO - Displaying summary statistics
+2025-10-21 07:34:37,162 - INFO - Checking missing values
+2025-10-21 07:34:37,183 - INFO - Missing values found: 0
+2025-10-21 07:34:54,645 - INFO - No missing values found - no imputation needed
+2025-10-21 07:34:57,917 - INFO - No missing values found - no imputation needed
+2025-10-21 07:35:08,563 - INFO - Displaying data types
+2025-10-21 07:35:19,975 - INFO - Column 'Amount' normalized and stored as 'normalized_amount'
+2025-10-21 07:36:41,344 - INFO - Generating correlation heatmap
+2025-10-21 07:37:54,028 - INFO - Plotting class distribution
+2025-10-21 07:37:55,461 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-10-21 07:37:55,721 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-10-21 07:38:13,388 - INFO - Plotting transaction amount distribution
+2025-10-21 07:38:36,605 - INFO - Training RandomForest for feature importance
+2025-10-21 08:01:36,586 - INFO - ✅ Scheduler started... It will run every 2 minutes.
+2025-10-21 08:01:36,587 - INFO - ===== Pipeline Execution Started =====
+2025-10-21 08:01:39,238 - INFO - Dataset loaded with shape: (284807, 31)
+2025-10-21 08:01:39,312 - INFO - Pre-processing complete
+2025-10-21 08:01:39,470 - INFO - EDA chart saved as fraud_plot.png
+2025-10-21 08:01:39,470 - INFO - ===== Pipeline Execution Finished =====
+
+2025-10-21 08:03:41,967 - INFO - ✅ Dataset loaded successfully. Shape: (284807, 31)
+2025-10-21 08:03:41,980 - INFO - No missing values found - no imputation needed
+2025-10-21 08:03:41,987 - INFO - Column 'Amount' normalized and stored as 'normalized_amount'
+2025-10-21 08:03:41,987 - INFO - Plotting class distribution
+2025-10-21 08:03:42,219 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-10-21 08:03:42,352 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-10-21 08:03:42,502 - INFO - Plotting transaction amount distribution
